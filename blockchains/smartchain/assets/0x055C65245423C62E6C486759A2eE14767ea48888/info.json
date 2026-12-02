@@ -1,0 +1,13 @@
+{
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "decimals": 18,
+  "description": "Tether USD (USDT) on BNB Smart Chain.",
+  "image": "https://raw.githubusercontent.com/luks83336-dot/assets/add-usdt-meta-8888/blockchains/smartchain/assets/0xa0130fADF998b3d418D8e465Aa23616ac9838888/logo.png",
+  "website": "https://tether.to",
+  "twitter": "https://x.com/Tether_to",
+  "telegram": "",
+  "buy": "",
+  "sell": "",
+  "creator": "0x6F7aE64E544f9184a753dF97A30d846766160fDe"
+}
